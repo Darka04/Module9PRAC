@@ -1,0 +1,14 @@
+C:\Users\user\RiderProjects\ConsoleApp6\bin\Debug\net8.0\DesignPatterns.exe
+C:\Users\user\RiderProjects\ConsoleApp6\bin\Debug\net8.0\DesignPatterns.deps.json
+C:\Users\user\RiderProjects\ConsoleApp6\bin\Debug\net8.0\DesignPatterns.runtimeconfig.json
+C:\Users\user\RiderProjects\ConsoleApp6\bin\Debug\net8.0\DesignPatterns.dll
+C:\Users\user\RiderProjects\ConsoleApp6\bin\Debug\net8.0\DesignPatterns.pdb
+C:\Users\user\RiderProjects\ConsoleApp6\obj\Debug\net8.0\DesignPatterns.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user\RiderProjects\ConsoleApp6\obj\Debug\net8.0\DesignPatterns.AssemblyInfoInputs.cache
+C:\Users\user\RiderProjects\ConsoleApp6\obj\Debug\net8.0\DesignPatterns.AssemblyInfo.cs
+C:\Users\user\RiderProjects\ConsoleApp6\obj\Debug\net8.0\DesignPatterns.csproj.CoreCompileInputs.cache
+C:\Users\user\RiderProjects\ConsoleApp6\obj\Debug\net8.0\DesignPatterns.dll
+C:\Users\user\RiderProjects\ConsoleApp6\obj\Debug\net8.0\refint\DesignPatterns.dll
+C:\Users\user\RiderProjects\ConsoleApp6\obj\Debug\net8.0\DesignPatterns.pdb
+C:\Users\user\RiderProjects\ConsoleApp6\obj\Debug\net8.0\DesignPatterns.genruntimeconfig.cache
+C:\Users\user\RiderProjects\ConsoleApp6\obj\Debug\net8.0\ref\DesignPatterns.dll
